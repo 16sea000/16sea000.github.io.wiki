@@ -1,7 +1,6 @@
 ### Show Toast
 ```java
-        Toast.makeText(getActivity(), "This is my Toast message!",
-        Toast.LENGTH_LONG).show();
+        Toast.makeText(getActivity(), "This is my Toast message!",Toast.LENGTH_LONG).show();
 ```
 
 ### Open Activity
