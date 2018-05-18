@@ -1,20 +1,20 @@
 ### Show Toast
 ```java
-        Toast.makeText(getActivity(), "This is my Toast message!",Toast.LENGTH_LONG).show();
+Toast.makeText(getActivity(), "This is my Toast message!",Toast.LENGTH_LONG).show();
 ```
 
 ### Open Activity
 ```java
-        Intent i = new Intent(getApplicationContext(), SecondActivity.class);
-        String type = v.getTag().toString();
-        startActivity(i);
+Intent i = new Intent(getApplicationContext(), SecondActivity.class);
+String type = v.getTag().toString();
+startActivity(i);
 ```
 ### Open Activity + Sending Data
 ```java
-        Intent i = new Intent(getApplicationContext(), SecondActivity.class);
-        String type = v.getTag().toString();
-        i.putExtra("name", "John Doe");
-        startActivity(i);
+Intent i = new Intent(getApplicationContext(), SecondActivity.class);
+String type = v.getTag().toString();
+i.putExtra("name", "John Doe");
+startActivity(i);
 ```
 ### Getting a Result from an Activity
 ```java
