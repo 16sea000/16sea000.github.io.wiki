@@ -2,6 +2,26 @@
 ```java
 Toast.makeText(getActivity(), "This is my Toast message!",Toast.LENGTH_LONG).show();
 ```
+### Button Click
+```xml
+    <Button
+        android:id="@+id/btn_m_in"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Click Me"
+        android:tag = "custom_info"
+        android:onClick="openSecondActivity"
+        />
+```
+```java
+    public void openSecondActivity(View v){
+        // do sth here
+    }
+```
+
+
+
 
 ### Open Activity
 ```java
