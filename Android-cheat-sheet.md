@@ -2,10 +2,10 @@
 ```java
 Toast.makeText(getActivity(), "This is my Toast message!",Toast.LENGTH_LONG).show();
 ```
-### Button Click
+### Button Click # 1
 ```xml
     <Button
-        android:id="@+id/btn_m_in"
+        android:id="@+id/btn_one"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
@@ -16,10 +16,31 @@ Toast.makeText(getActivity(), "This is my Toast message!",Toast.LENGTH_LONG).sho
 ```
 ```java
     public void openSecondActivity(View v){
-        // do sth here
+        //Write your code here
     }
 ```
+### Button Click #2
 
+```xml
+    <Button
+        android:id="@+id/btn_one"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Click Me"
+        android:tag = "custom_info"
+        />
+```
+```java
+        Button btn = (Button) findViewById(R.id.btn_one); 
+        btn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                 // String type = v.getTag().toString(); // (optional) to get tag info 
+                //Write your code here
+            }
+        });
+```
 
 
 
