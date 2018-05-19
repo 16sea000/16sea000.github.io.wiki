@@ -167,3 +167,10 @@ edit.putString("username", "John Doe");
 edit.putString("password", "12345678");
 edit.apply();
 ```
+
+### Read saved data
+```java
+SharedPreferences pref = getApplicationContext().getSharedPreferences("user", 0);
+        String userName = pref.getString("username", "");
+        String password = pref.getString("password", "");
+```
