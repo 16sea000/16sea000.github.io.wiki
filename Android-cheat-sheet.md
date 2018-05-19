@@ -159,4 +159,11 @@ alert.show();
 ````
 
 
-
+### Save Data
+```java
+SharedPreferences userDetails = context.getSharedPreferences("userdetails", MODE_PRIVATE);
+Editor edit = userDetails.edit();
+edit.putString("username", "John Doe");
+edit.putString("password", "12345678");
+edit.apply();
+```
