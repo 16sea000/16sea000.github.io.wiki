@@ -41,6 +41,15 @@ Toast.makeText(getActivity(), "This is my Toast message!",Toast.LENGTH_LONG).sho
    String val = helloTV.getText().toString();
 ```
 
+### Image View
+
+```xml
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@mipmap/ic_launcher"/>
+```
+
 ### Button Click # 1
 ```xml
     <Button
