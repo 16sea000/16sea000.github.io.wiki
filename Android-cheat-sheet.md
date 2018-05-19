@@ -2,6 +2,45 @@
 ```java
 Toast.makeText(getActivity(), "This is my Toast message!",Toast.LENGTH_LONG).show();
 ```
+
+### Edit Text
+
+```xml
+   <EditText
+        android:id="@+id/first_name_et"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="First name"
+        android:inputType="textPersonName"/>
+```
+```java
+   //Init Edit Text
+   EditText firstNameEt = (EditText)findViewById(R.id.first_name_et);
+
+   String name = firstNameEt.getText().toString(); //Get relevant data and assign to String
+```
+
+### Text View
+
+```xml
+    <TextView
+        android:id="@+id/name_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:text="Hello World"
+        android:textColor="#789121"
+        android:textSize="40dp"/>
+```
+```java
+   TextView helloTV = (TextView)findViewById(R.id.name_tv);
+   
+   //Set text
+   helloTV.setText("This is a text view message");
+
+   //Get text
+   String val = helloTV.getText().toString();
+```
+
 ### Button Click # 1
 ```xml
     <Button
