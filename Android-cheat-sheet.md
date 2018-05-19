@@ -81,3 +81,34 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
     }
 }
 ````
+
+### Alert Dialog Box
+```java
+AlertDialog.Builder alert = new AlertDialog.Builder(BookProfileActivity.this);
+
+alert.setTitle("Demo Title"); //Adding a title
+alert.setMessage("This is a demo message"); //Adding a display message
+alert.setIcon(android.R.drawable.bottom_bar); //Adding an icon to dialog box   
+
+alert.setPositiveButton("Ok", new DialogInterface.OnClickListener() {
+   @Override
+   public void onClick(DialogInterface dialog, int which) {
+       //Do your action here 
+       dialog.dismiss();
+   }
+});
+
+alert.setNegativeButton("No", new DialogInterface.OnClickListener() {
+   @Override
+   public void onClick(DialogInterface dialog, int which) {
+      //Do your action here 
+      dialog.dismiss();
+   }
+});
+
+alert.show();
+ 
+````
+
+
+
